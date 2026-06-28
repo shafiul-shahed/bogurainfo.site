@@ -62,25 +62,26 @@
             color: #ffc107;
         }
 
-        /* Hero Section */
+        /* Hero Section with Live Background Image */
         .hero {
-            background: linear-gradient(rgba(27, 77, 62, 0.8), rgba(27, 77, 62, 0.9)), 
-                        url('https://images.unsplash.com/photo-1625127050012-3daef2825b42?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            background: linear-gradient(rgba(27, 77, 62, 0.75), rgba(27, 77, 62, 0.85)), 
+                        url('https://images.unsplash.com/photo-1625127050012-3daef2825b42?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
             color: white;
             text-align: center;
-            padding: 8rem 2rem;
+            padding: 10rem 2rem;
         }
 
         .hero h1 {
             font-size: 3.5rem;
             margin-bottom: 1rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
         }
 
         .hero p {
             font-size: 1.25rem;
             max-width: 600px;
             margin: 0 auto 2rem auto;
-            opacity: 0.9;
+            opacity: 0.95;
         }
 
         .btn {
@@ -93,11 +94,13 @@
             font-size: 1rem;
             cursor: pointer;
             text-decoration: none;
-            transition: background-color 0.3s ease;
+            transition: background-color 0.3s ease, transform 0.2s;
+            display: inline-block;
         }
 
         .btn:hover {
             background-color: #e0a800;
+            transform: translateY(-2px);
         }
 
         /* Container Grid Layout */
@@ -158,24 +161,19 @@
             border-radius: 8px;
             overflow: hidden;
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-            transition: transform 0.3s ease;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
         }
 
         .place-card:hover {
             transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
         }
 
         .place-img {
-            height: 200px;
-            background-color: #e9ecef;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #6c757d;
-            font-weight: bold;
-            font-size: 1.1rem;
+            height: 220px;
             background-size: cover;
             background-position: center;
+            transition: transform 0.5s ease;
         }
 
         .place-content {
@@ -187,15 +185,17 @@
             margin-bottom: 0.75rem;
         }
 
-        /* Food Special Section */
+        /* Food Special Section with Background Image */
         .delicacy {
-            background-color: #eef5f2;
-            padding: 4rem 2rem;
+            background: linear-gradient(rgba(238, 245, 242, 0.9), rgba(238, 245, 242, 0.9)),
+                        url('https://images.unsplash.com/photo-1574085733277-851d9d856a3a?auto=format&fit=crop&w=1200&q=80') center/cover;
+            padding: 5rem 2rem;
             border-radius: 12px;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
         }
 
         .delicacy-content {
@@ -205,12 +205,13 @@
         .badge {
             background-color: #1b4d3e;
             color: white;
-            padding: 0.25rem 0.75rem;
+            padding: 0.35rem 1rem;
             border-radius: 20px;
             font-size: 0.85rem;
             font-weight: 600;
             display: inline-block;
-            margin-bottom: 1rem;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.5px;
         }
 
         /* Footer */
@@ -218,9 +219,10 @@
             background-color: #113328;
             color: rgba(255,255,255,0.7);
             text-align: center;
-            padding: 2rem;
+            padding: 2.5rem;
             margin-top: 6rem;
             font-size: 0.9rem;
+            border-top: 3px solid #ffc107;
         }
 
         /* Responsive Breakpoints */
@@ -290,9 +292,7 @@
             
             <!-- Place 1 -->
             <div class="place-card">
-                <div class="place-img" style="background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1596117564132-02685934bc0a?auto=format&fit=crop&w=500&q=80'); height: 200px; color: white;">
-                    Mahasthangarh
-                </div>
+                <div class="place-img" style="background-image: url('https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=600&q=80');"></div>
                 <div class="place-content">
                     <h3>Mahasthangarh Citadel</h3>
                     <p>The earliest documented urban archaeological site in Bangladesh. It contains the ruins of the ancient fortification system of Pundranagara.</p>
@@ -301,20 +301,16 @@
 
             <!-- Place 2 -->
             <div class="place-card">
-                <div class="place-img" style="background-color: #3a5f43; color: white;">
-                    Gokul Medh
-                </div>
+                <div class="place-img" style="background-image: url('https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=600&q=80');"></div>
                 <div class="place-content">
-                    <h3>Behular Bashor Ghor</h3>
+                    <h3>Gokul Medh (Behular Bashor Ghor)</h3>
                     <p>A multi-tiered high archaeological mound traditionally linked with local mythology and the timeless folklore of Behula and Lakhindar.</p>
                 </div>
             </div>
 
             <!-- Place 3 -->
             <div class="place-card">
-                <div class="place-img" style="background-color: #2c4c38; color: white;">
-                    Kherua Mosque
-                </div>
+                <div class="place-img" style="background-image: url('https://images.unsplash.com/photo-1561361513-2d000a50f0db?auto=format&fit=crop&w=600&q=80');"></div>
                 <div class="place-content">
                     <h3>Kherua Mosque</h3>
                     <p>Located in Sherpur Upazila, this monument features magnificent Sultanate-era brick architecture and classic three-dome geometric harmony.</p>
@@ -330,7 +326,7 @@
             <div class="delicacy-content">
                 <span class="badge">Official GI Tagged Product</span>
                 <h2 style="color: #1b4d3e; font-size: 2rem; margin-bottom: 1rem;">Bogura's Legendary Misti Doi</h2>
-                <p style="margin-bottom: 1.5rem; color: #555;">
+                <p style="margin-bottom: 1.5rem; color: #444; font-size: 1.1rem;">
                     No journey to Bogura is complete without tasting its distinctively thick, creamy sweet curd. Pioneered centuries ago in Sherpur by artisan milk-smiths, this unique dessert possesses a texture and deep flavor profile unmatched anywhere else in South Asia.
                 </p>
             </div>
